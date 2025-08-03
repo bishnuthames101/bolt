@@ -1,12 +1,19 @@
 model_list:
-  - model_name: "github/gpt-4o"
+  - model_name: "deepseek/deepseek-r1"
     litellm_params: 
-      model: "github/gpt-4o"
-      api_key: "os.environ/OPENAI_LIKE_API_KEY"
-  - model_name: "github/gpt-4o-mini"
+      model: "openrouter/deepseek/deepseek-r1"
+      api_key: "os.environ/OPEN_ROUTER_API_KEY"
+      api_base: "https://openrouter.ai/api/v1"
+  - model_name: "deepseek/deepseek-coder"
     litellm_params: 
-      model: "github/gpt-4o-mini"
-      api_key: "os.environ/OPENAI_LIKE_API_KEY"
+      model: "openrouter/deepseek/deepseek-coder"
+      api_key: "os.environ/OPEN_ROUTER_API_KEY"
+      api_base: "https://openrouter.ai/api/v1"
+  - model_name: "anthropic/claude-3.5-sonnet"
+    litellm_params: 
+      model: "openrouter/anthropic/claude-3.5-sonnet"
+      api_key: "os.environ/OPEN_ROUTER_API_KEY"
+      api_base: "https://openrouter.ai/api/v1"
 #  - model_name: "github/Phi-3-5-MoE-instruct"
 #    litellm_params: 
 #      model: "github/Phi-3-5-MoE-instruct"
